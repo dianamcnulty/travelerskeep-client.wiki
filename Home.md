@@ -7,3 +7,6 @@ Wireframes:
 - Add content view: https://wireframe.cc/c1vVE5
 - Update view: https://wireframe.cc/AM9pjj
 
+API Heroku Repo: https://dashboard.heroku.com/apps/travelerskeep
+API deployed site: https://travelerskeep.herokuapp.com/
+API Github Repo: https://github.com/dianamcnulty/travelerskeep-api/wiki
